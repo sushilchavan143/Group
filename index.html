@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Raksha Bandhan 🎉</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0e001f;
+      color: #fff;
+      overflow: auto;
+    }
+
+    #top-banner {
+      width: 100%;
+      text-align: center;
+      background: #000;
+      padding: 5px 0;
+      position: sticky;
+      top: 0;
+      z-index: 9999;
+    }
+
+    #landing {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: linear-gradient(270deg, #ff00c8, #00fff2, #ffea00, #ff00c8);
+      background-size: 800% 800%;
+      animation: gradientShift 10s ease infinite, zoomPulse 4s ease-in-out infinite;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 100;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @keyframes zoomPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    #landing h1 {
+      font-size: 1.8rem;
+      color: white;
+      margin-bottom: 2rem;
+      text-shadow: 0 0 20px #fff;
+    }
+
+    .reveal-btn {
+      padding: 1rem 2rem;
+      font-size: 1.1rem;
+      background: transparent;
+      border: 2px solid #fff;
+      border-radius: 10px;
+      color: #fff;
+      cursor: pointer;
+      box-shadow: 0 0 20px #0ff, 0 0 40px #f0f, 0 0 60px #ff0;
+      transition: transform 0.3s;
+    }
+
+    .reveal-btn:hover {
+      transform: scale(1.1);
+    }
+
+    #main {
+      display: none;
+      width: 100vw;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #120041, #000430);
+      background-size: 200% 200%;
+      animation: backgroundPulse 20s infinite;
+      overflow: auto;
+      padding: 70px 4vw 20px;
+      text-align: center;
+    }
+
+    @keyframes backgroundPulse {
+      0%, 100% { background-position: 0% 0%; }
+      50% { background-position: 100% 100%; }
+    }
+
+    .rakhi-image {
+      width: 100%;
+      max-width: 400px;
+      margin: 0 auto 1rem;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 0 20px magenta, 0 0 40px cyan;
+      animation: zoomPulse 4s ease-in-out infinite;
+    }
+
+    .celebration-text {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      background: linear-gradient(90deg, magenta, cyan);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: discoText 4s linear infinite, textBlink 1.5s ease-in-out infinite;
+    }
+
+    @keyframes discoText {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    @keyframes textBlink {
+      0%, 100% { text-shadow: 0 0 10px #fff; }
+      50% { text-shadow: 0 0 30px #ff00ff, 0 0 20px #00ffff; }
+    }
+
+    .greeting {
+      font-size: 1.3rem;
+      margin-top: 1rem;
+      line-height: 1.5;
+    }
+
+    .highlight {
+      color: #0ff;
+      animation: glowName 2s infinite, zoomPulse 3s infinite;
+    }
+
+    @keyframes glowName {
+      0%, 100% { text-shadow: 0 0 10px #ff0; }
+      50% { text-shadow: 0 0 20px #f0f, 0 0 30px #0ff; }
+    }
+
+    .input-section {
+      margin-top: 1rem;
+    }
+
+    .input-section input {
+      background: #111;
+      border: 2px solid #0ff;
+      border-radius: 8px;
+      color: #fff;
+      padding: 0.5rem;
+      margin: 0.3rem auto;
+      width: 90%;
+      max-width: 300px;
+      font-size: 1rem;
+      display: block;
+    }
+
+    .gift-button {
+      display: inline-block;
+      background: linear-gradient(90deg, gold, orange);
+      padding: 1rem 1.5rem;
+      border-radius: 20px;
+      margin-top: 1rem;
+      font-size: 1.1rem;
+      text-decoration: none;
+      color: #000;
+      font-weight: bold;
+      box-shadow: 0 0 15px gold, 0 0 30px orange;
+      animation: bounceGlow 2s infinite;
+    }
+
+    @keyframes bounceGlow {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    .whatsapp-btn {
+      background: #25D366;
+      color: white;
+      padding: 0.7rem 1.5rem;
+      border-radius: 25px;
+      font-size: 1rem;
+      font-weight: bold;
+      display: inline-flex;
+      align-items: center;
+      margin-top: 1rem;
+      text-decoration: none;
+      box-shadow: 0 0 10px #25D366;
+    }
+
+    .whatsapp-btn img {
+      height: 20px;
+      margin-right: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Banner Ad -->
+<div id="top-banner">
+  <script type="text/javascript">
+    atOptions = {
+      'key' : '408028870b3714e1ed95b814721c1be6',
+      'format' : 'iframe',
+      'height' : 50,
+      'width' : 320,
+      'params' : {}
+    };
+  </script>
+  <script type="text/javascript" src="//www.highperformanceformat.com/408028870b3714e1ed95b814721c1be6/invoke.js"></script>
+</div>
+
+<!-- Landing Screen -->
+<div id="landing">
+  <h1>Special Raksha Bandhan message waiting for you</h1>
+  <button class="reveal-btn" onclick="reveal()">Click to Reveal</button>
+</div>
+
+<!-- Main Celebration Section -->
+<div id="main">
+  <img src="rakhi.gif" class="rakhi-image" alt="Rakhi GIF">
+  <div class="celebration-text">🎉 Happy Raksha Bandhan 🎉</div>
+  <div class="greeting" id="greeting"></div>
+
+  <div class="input-section">
+    <input type="text" id="nameInput" placeholder="Enter your name">
+
+    <a href="https://amzn.to/4fwqOn4" target="_blank" class="gift-button">🎁 Special Rakhi Gifts 🎁 👇</a>
+
+    <a class="whatsapp-btn" id="waShare" href="#" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" />
+      Share on WhatsApp
+    </a>
+  </div>
+</div>
+
+<!-- Audio -->
+<audio id="bgm" src="rakhi.mp3" loop></audio>
+
+<script>
+  function reveal() {
+    document.getElementById('landing').style.display = 'none';
+    document.getElementById('main').style.display = 'block';
+    document.getElementById('bgm').play();
+
+    const name = document.getElementById('nameInput').value || "तुझ्या भावाकडून";
+    const msg = "राखी फक्त दोर नाही, ती वचन आहे.\n\nवचन – की मी नेहमी तुझ्या पाठीशी असेन,\nवचन – की तुझ्या प्रत्येक अश्रूंवर मी हसवेन,\nवचन – की तुझं स्वप्न, माझं मिशन होईल.\n\nHappy Raksha Bandhan, बहिणा! तू माझा अभिमान आहेस.";
+
+    document.getElementById('greeting').innerHTML = `<span class="highlight">${name}</span> चं शुभेच्छा संदेश: <br><br>${msg.replace(/\n/g, '<br>')}`;
+
+    const shareText = `${name} चं शुभेच्छा संदेश: ${msg}\n\nपाहा येथे 👉 https://raksha.page.link/rakhi`; // Short link example
+    document.getElementById('waShare').href = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
+  }
+</script>
+
+</body>
+</html>
